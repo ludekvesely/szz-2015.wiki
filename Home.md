@@ -42,3 +42,5 @@ http://www.fm.tul.cz/files/Standardni_prubeh_statni_zaverecne_zkousky.pdf
 http://www.fm.tul.cz/files/TematO_IT_BS14.pdf
 
 Více na [[samostatné stránce|Tematické okruhy]]
+
+***
