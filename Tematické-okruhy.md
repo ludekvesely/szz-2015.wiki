@@ -1,11 +1,10 @@
 _Tematické okruhy ke státní závěrečné zkoušce 2014/15 Určeno pro studenty BSP oboru Informační technologie FM TUL._
 
-http://www.fm.tul.cz/files/TematO_IT_BS14.pdf
+- http://www.fm.tul.cz/files/TematO_IT_BS14.pdf
 
 
-***
-
-##### Matematika
+  ***
+  #### Matematika
 
 1. Posloupnosti reálných čísel, limity. Spojitost a limita funkce. (Definice, výpočty, praktický význam.)
 2. Derivace a diferenciál. Integrál. (Definice, výpočty, praktický význam.)
@@ -20,7 +19,8 @@ http://www.fm.tul.cz/files/TematO_IT_BS14.pdf
 11. Stromy a jejich procházení. Prohledávání grafu do hloubky a do šířky. Hledání kostry grafu. Hledání nejkratších cest v grafu.
 
 
-##### Počítače, programování, algoritmy
+  ***
+  #### Počítače, programování, algoritmy
 
 12. Číselné soustavy, binární číselná soustava. Kódování informací, binární váhový kód, kódování záporných čísel. Standardní jednoduché datové typy s pevnou a s pohyblivou řádovou tečkou. Základní strukturované datové typy (pole, rekord apod.). Paměť počítače, adresa, uložení základních datových typů v paměti počítače.
 13. Programátorský model procesoru, instrukce, instrukční soubor, symbolická adresa, operace v registrech, s pamětí, I/O operace. Sekvence instrukcí, algoritmizace základních úloh v jazyku symbolických adres. Časování programu, podprogramy, přerušení.
@@ -31,16 +31,16 @@ http://www.fm.tul.cz/files/TematO_IT_BS14.pdf
 18. Tvorba aplikací v prostředí konzole a MS Windows. Vývojová prostředí. Programátorské rozhraní operačního systému. Pokročilejší programátorské techniky jako zpracování zpráv, programování threadů, synchronizace procesů.
 19. Operační systém, vysvětlení pojmu, typy, poskytované funkce. Správa procesů v operačním systému, vztah programu a procesu, životní cyklus procesu.
 
-
-##### Počítačové sítě a Internet
+  ***
+  #### Počítačové sítě a Internet
 
 20. Principy vrstvené architektury počítačových sítí, referenční model OSI. Charakteristika lokálních počítačových sítí. Technologie Ethernet, její principy a vývoj, algoritmus CSMA/CD. Bezdrátové lokální sítě standardu IEEE 802.11.
 21. Základní principy činnosti protokolů sítě Internet – IP, TCP, UDP. Domain Name System, jeho role a činnost, DNS servery, postup řešení dotazu, reverzní DNS.
 22. Základní principy WWW, HTTP, HTML. Jazyk (X)HTML, jeho charakteristika, možnosti a omezení. CSS – vlastnosti, hodnoty, dědění, kaskádování. Blokový model CSS.
 23. Webové aplikace – charakteristika programování na straně serveru a klienta. Základy jazyka JavaScript. DOM a přístup k prvkům stránky. Jazyk PHP. Problematika uchovávání stavových informací, cookies.
 
-
-##### Signály, zpracování informace, grafika, multimédia
+  ***
+  #### Signály, zpracování informace, grafika, multimédia
 
 24. Signály a systémy. LTI systémy. Přenosová funkce, impulsní odezva. Konvoluce u číslicových signálů.
 Autokorelační funkce a její praktické využití.
@@ -49,8 +49,8 @@ Autokorelační funkce a její praktické využití.
 27. Práce s grafickou informací, kódování barvy, barevné modely používané v počítačové grafice, grafické formáty.
 28. Geometrické transformace, realizace transformací v grafických systémech pomocí transformačních matic. Generování křivek v počítačové grafice a jejich vlastnosti.
 
-
-##### Hardware a elektronika
+  ***
+  #### Hardware a elektronika
 
 29. Kombinační logické obvody (jejich charakteristika, možnosti realizace pomocí logických hradel,
 multiplexorů a dekodérů.
@@ -59,8 +59,8 @@ multiplexorů a dekodérů.
 32. Procesory, FPGA obvody (realizace automatů pomocí procesorů a FPGA)
 33. Základní technologie výroby integrovaných obvodů
 
-
-##### Databázové systémy
+  ***
+  #### Databázové systémy
 
 34. Návrh relačních databází, normální formy, normalizace
 35. Konceptuální modelování, RRD a DFD, slabá entita, kardinalita, parcialita vztahu, realizace vztahu M:N v relačním modelu dat
