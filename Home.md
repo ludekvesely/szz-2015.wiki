@@ -5,7 +5,9 @@
 
 ### O této stránce
 
-Tuto stránku jsem vytvořil abychom společně vypracovali okruhy ke státnicím v červnu 2015. Naleznete zde podrobné info o průběhu státnic nebo pokračujte na [[stránku s okruhy|Tematické okruhy]]. Pokud se chcete pridat, napiste mi nazev vaseho uctu na githubu na mail ludek.vesely@email.com.
+Tuto stránku jsem vytvořil abychom společně vypracovali okruhy ke státnicím v červnu 2015. Naleznete zde podrobné info o průběhu státnic nebo pokračujte na [[stránku s okruhy|Tematické okruhy]]. 
+
+Pokud se chcete pridat, napiste mi nazev vaseho uctu na githubu na mail ludek.vesely@email.com.
 
 
 ***
