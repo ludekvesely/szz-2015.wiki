@@ -1,6 +1,8 @@
+## Státnice červen 2015 - FM TUL, obor IT
+
 ### O této stránce
 
-Tuto stránku jsem vytvořil abychom společně vypracovali okruhy ke státnicím v červnu 2015.
+Tuto stránku jsem vytvořil abychom společně vypracovali okruhy ke státnicím v červnu 2015. Naleznete zde podrobné info o průběhu státnic nebo pokračujte na [[stránku s okruhy|Tematické okruhy]]
 
 
 ***
