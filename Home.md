@@ -5,7 +5,7 @@
 
 ### O této stránce
 
-Tuto stránku jsem vytvořil abychom společně vypracovali okruhy ke státnicím v červnu 2015. Naleznete zde podrobné info o průběhu státnic nebo pokračujte na [[stránku s okruhy|Tematické okruhy]]. 
+Tuto stránku jsem vytvořil abychom společně vypracovali okruhy ke státnicím v červnu 2015. Naleznete zde podrobné info o průběhu státnic nebo pokračujte na [[stránku s okruhy|00. Tematické okruhy]]. 
 
 Pokud se chcete pridat, napiste mi nazev vaseho github uctu na mail ludek.vesely@email.com.
 
@@ -43,6 +43,6 @@ http://www.fm.tul.cz/files/Standardni_prubeh_statni_zaverecne_zkousky.pdf
 
 http://www.fm.tul.cz/files/TematO_IT_BS14.pdf
 
-Více na [[samostatné stránce|Tematické okruhy]]
+Více na [[samostatné stránce|00. Tematické okruhy]]
 
 ***
