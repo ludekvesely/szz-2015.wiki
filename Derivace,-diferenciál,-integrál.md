@@ -1,0 +1,1 @@
+http://public.ludekvesely.cz/fm-tul-szz/TUL_IT_SZZ/02.%20Derivace%20a%20diferenci†l.%20Integr†l.%20(Definice,%20vÏpoüty,%20praktickÏ%20vÏznam.)%20(PonikelskÏ).doc.pdf
