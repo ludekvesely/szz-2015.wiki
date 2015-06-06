@@ -36,6 +36,12 @@ http://www.fm.tul.cz/files/harmonog_%20SZZ_15.pdf
 
 http://www.fm.tul.cz/files/Standardni_prubeh_statni_zaverecne_zkousky.pdf
 
+***
+
+### Komise, rozpis
+
+http://www.fm.tul.cz/files/SZZ_cerven2015.pdf
+
 
 ***
 
